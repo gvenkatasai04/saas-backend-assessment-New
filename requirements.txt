@@ -1,0 +1,17 @@
+Django==5.2.15
+djangorestframework==3.17.1
+djangorestframework-simplejwt==5.5.1
+drf-nested-routers==0.95.0
+drf-spectacular==0.29.0
+django-cors-headers==4.9.0
+psycopg2-binary==2.9.12
+python-decouple==3.8
+stripe==15.2.0
+google-auth==2.53.0
+requests==2.34.2
+gunicorn==23.0.0
+
+# Testing
+pytest==9.0.3
+pytest-django==4.12.0
+factory-boy==3.3.3
